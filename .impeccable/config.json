@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/web/styles.css"
+        ],
+        "createdAt": "2026-11-18T00:21:30.797Z",
+        "reason": "Claude decided: L79 is the markdown blockquote rule in the issue-draft renderer (.dv-md blockquote), a neutral --color-border quote rule matching GitHub's markdown rendering, not a colored accent on a card"
+      }
+    ]
+  }
+}

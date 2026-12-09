@@ -1,0 +1,7 @@
+// Vendored verbatim from pierrecomputer/pierre apps/diffshub/lib/cn.ts (Apache-2.0).
+import { type ClassValue, clsx } from 'clsx';
+import { twMerge } from 'tailwind-merge';
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
